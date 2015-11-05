@@ -1,5 +1,6 @@
 <table>
 <thead>
+<tr><th colspan="4">Jobs</th></tr>
 <tr>
 <th>Column Name</th>
 <th>Data Type</th>
