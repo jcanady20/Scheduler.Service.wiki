@@ -1,5 +1,5 @@
 Tables
-
+  [[Activity|Table Activity]]
 Views
 
 Functions
