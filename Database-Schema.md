@@ -1,10 +1,12 @@
 Tables
 
-  [[Activity|Table Activity]]
-  [[JobHistory|Table JobHistory]]
-  [[Jobs|Table Jobs]]
-  [[JobSchedules|Table JobSchedules]]
-  [[Settings|Table Settings]]
+|Table | Description |
+|------|-------------|
+|[[Activity|Table Activity]]| Job Activity|
+|[[JobHistory|Table JobHistory]]| Job History|
+|[[Jobs|Table Jobs]]| Jobs|
+|[[JobSchedules|Table JobSchedules]]| Job Schedules|
+|[[Settings|Table Settings]]| Settings|
 
 Views
 
