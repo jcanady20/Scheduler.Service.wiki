@@ -2,7 +2,7 @@
 <table>
 <thead>
      <tr>
-         <th colspan="4">JobSchedules</th>
+         <th colspan="4">Schedules</th>
      </tr>
      <tr>
         <th>Column Name</th>
